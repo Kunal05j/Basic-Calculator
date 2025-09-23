@@ -15,9 +15,7 @@
 # Tools Used
 
 - React (18+)
-
-- Node.js (18+)
-
+- 
 - CSS3
 
 # Example
